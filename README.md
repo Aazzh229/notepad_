@@ -1,4 +1,4 @@
-# 📝 Notepad Aii - Aplikasi Catatan Digital
+#  Notepad Aii - Aplikasi Catatan Digital
 
 Notepad Aii adalah aplikasi Flutter modern untuk mencatat dan mengelola catatan digital dengan fitur-fitur lengkap seperti simpan PDF/Word, PIN lock, recycle bin 30 hari, pencarian, pengurutan, dan banyak lagi.
 
@@ -6,14 +6,14 @@ Notepad Aii adalah aplikasi Flutter modern untuk mencatat dan mengelola catatan 
 ![Flutter](https://img.shields.io/badge/Flutter-3.0+-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## ✨ Fitur Unggulan
+##  Fitur Unggulan
 
-### 📌 Manajemen Catatan
+###  Manajemen Catatan
 - Buat, edit, dan hapus catatan dengan mudah
 - Pin catatan penting untuk akses cepat
 - Seleksi banyak catatan sekaligus untuk operasi bulk
 
-### 🔍 Pencarian & Pengurutan
+###  Pencarian & Pengurutan
 - Pencarian real-time berdasarkan judul atau isi
 - 5 opsi pengurutan:
   - Pinned terlebih dahulu (default)
@@ -22,28 +22,28 @@ Notepad Aii adalah aplikasi Flutter modern untuk mencatat dan mengelola catatan 
   - Judul A–Z
   - Judul Z–A
 
-### 🔐 Keamanan
+###  Keamanan
 - PIN Lock untuk melindungi seluruh notebook
 - Ubah PIN kapan saja
 - Akses hanya dengan PIN yang benar
 
-### 📤 Export Catatan
+###  Export Catatan
 - Simpan catatan sebagai **PDF**
 - Simpan catatan sebagai **Word** (.doc)
 - Export per catatan dengan nama file otomatis dari judul
 
-### 🗑️ Recycle Bin Cerdas
+###  Recycle Bin Cerdas
 - Catatan dihapus disimpan 30 hari
 - Pulihkan catatan kapan saja dalam periode 30 hari
 - Penghapusan otomatis setelah 30 hari
 - Indikator hari tersisa untuk catatan yang akan dihapus
 
-### 🌓 Tema Dinamis
+###  Tema Dinamis
 - Mode terang dan gelap
 - Mengikuti pengaturan sistem device
 - Warna yang dirancang untuk kenyamanan mata
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Instalasi
 ```bash
@@ -67,12 +67,12 @@ flutter run -d chrome
 4. **Export PDF**: Buka catatan → Tap ikon **📄**
 5. **Recycle Bin**: Tab kedua → Pulihkan atau hapus permanen
 
-## 📚 Dokumentasi
+##  Dokumentasi
 
 Untuk panduan lengkap tentang fitur dan cara penggunaan, baca:
 - **[README_USAGE.md](README_USAGE.md)** - Panduan penggunaan aplikasi lengkap
 
-## 🎯 Fitur Teknis
+##  Fitur Teknis
 
 | Fitur | Status | Deskripsi |
 |-------|--------|-----------|
@@ -88,7 +88,7 @@ Untuk panduan lengkap tentang fitur dan cara penggunaan, baca:
 | Dark Mode | ✅ | Tema gelap otomatis |
 | Warning Dialog | ✅ | Pertanyaan saat ada unsaved changes |
 
-## 📁 Struktur Proyek
+##  Struktur Proyek
 
 ```
 notepad_aii/
@@ -114,7 +114,7 @@ notepad_aii/
 - **File Access**: package:path_provider
 - **File Sharing**: package:share_plus
 
-## ⚙️ Persyaratan Sistem
+##  Persyaratan Sistem
 
 | Requirement | Versi Minimum |
 |------------|--------------|
@@ -124,7 +124,7 @@ notepad_aii/
 | iOS | 11.0 |
 | RAM | 2GB |
 
-## 🎨 Desain & UX
+##  Desain & UX
 
 - **Design System**: Material Design 3
 - **Color Scheme**: 
@@ -133,21 +133,21 @@ notepad_aii/
 - **Typography**: Georgia font family
 - **Responsiveness**: Optimized untuk semua ukuran layar
 
-## 📋 Changelog
+##  Changelog
 
 ### Version 1.0 (2026)
 - ✅ Initial Release
 - ✅ All core features implemented
 - ✅ Stable and production-ready
 
-## 🔒 Catatan Keamanan
+##  Catatan Keamanan
 
 - Default PIN: `1234` - Ubah segera setelah first launch
 - PDF/Word files disimpan di temp directory - backup secara berkala
 - Recycle Bin memberikan safety net 30 hari
 - Tidak ada sinkronisasi cloud (data lokal saja)
 
-## 💡 Tips Penggunaan
+##  Tips Penggunaan
 
 1. **Backup Penting**: Export catatan penting ke PDF/Word secara berkala
 2. **Gunakan PIN**: Lindungi catatan pribadi dengan PIN lock
@@ -155,7 +155,7 @@ notepad_aii/
 4. **Search Power**: Cari berdasarkan kata dalam isi catatan
 5. **Trust Safety Net**: 30 hari recycle bin adalah backup terakhir
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Tombol tidak terlihat
 - Pastikan menggunakan tema yang appropriate
@@ -169,11 +169,11 @@ notepad_aii/
 - Verifikasi write permission ke temp directory
 - Try clearing temp files
 
-## 📝 Lisensi
+##  Lisensi
 
 MIT License - Bebas digunakan untuk keperluan pribadi dan komersial
 
-## 👨‍💻 Kontribusi
+##  Kontribusi
 
 Kontribusi dan feedback sangat diterima. Silakan:
 1. Fork repository
@@ -182,12 +182,12 @@ Kontribusi dan feedback sangat diterima. Silakan:
 4. Push ke branch
 5. Buat Pull Request
 
-## 📞 Kontak & Support
+##  Kontak & Support
 
 Untuk pertanyaan, saran, atau laporan bug, silakan buat issue atau hubungi tim pengembang.
 
 ---
 
-**Dibuat dengan ❤️ menggunakan Flutter**
+**Dibuat dengan  menggunakan Flutter**
 
-Selamat menggunakan **Notepad Aii**! Semoga aplikasi ini membantu Anda mengelola catatan dengan lebih baik. 📝✨
+Selamat menggunakan **Notepad Aii**! Semoga aplikasi ini membantu Anda mengelola catatan dengan lebih baik. 
