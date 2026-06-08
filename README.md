@@ -2,9 +2,6 @@
 
 Notepad Aii adalah aplikasi Flutter modern untuk mencatat dan mengelola catatan digital dengan fitur-fitur lengkap seperti simpan PDF/Word, PIN lock, recycle bin 30 hari, pencarian, pengurutan, dan banyak lagi.
 
-![Status](https://img.shields.io/badge/Status-Stable-brightgreen)
-![Flutter](https://img.shields.io/badge/Flutter-3.0+-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ##  Fitur Unggulan
 
